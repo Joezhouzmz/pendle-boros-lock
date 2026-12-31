@@ -1,7 +1,7 @@
 """New Boros markets: first days vs neighbouring maturity (same venue, coin, collateral). Trade at hour h: sell new/buy neighbour (or reverse) at bid/ask, close at bid/ask 7 days later.
 P&L in bp of notional: legs scaled to equal DV (notional*time) so parallel moves cancel; floating legs cancel only while both run with equal notional -> use equal notional and count rate move * time + carry difference."""
+import sys, os; sys.path[:0] = [os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', d) for d in ('shared', '4-two-collaterals')]
 from lib import *
-from t1_small import I
 by=collections.defaultdict(list)
 for i,k in I.items(): by[(k['venue'],k['coin'],k['tok'],bool(k['spread']))].append(i)
 Q={}

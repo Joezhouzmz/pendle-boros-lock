@@ -35,3 +35,4 @@ def t(x):
 def q(x,p): x=sorted(x); return x[min(len(x)-1,int(p*len(x)))]
 def month(ts):
     import time; return time.strftime('%Y-%m',time.gmtime(ts-DAY))
+I={i:info(i) for i in M}

@@ -69,7 +69,7 @@ def coverage():
     for m in load('boros_markets.json'):
         if m['metadata'].get('isSpreadMarket'): continue
         u = m['metadata']['underlyingSymbol']; c[m['platform']['name'], u if u in coins else '其他'] += 1
-    ex = sorted({e for e, _ in c}, key=lambda e: -sum(c[e, k] for k in coins)); mx = max(c.values()); s = Svg(860, 104 + 40 * len(ex) + 40, 'Boros 上线过的市场', '数字是市场个数，每个到期日、每种抵押品各算一个。主回测用的是 Hyperliquid 的 BTC、ETH、HYPE')
+    ex = sorted({e for e, _ in c}, key=lambda e: -sum(c[e, k] for k in coins)); mx = max(c.values()); s = Svg(860, 104 + 40 * len(ex) + 40, 'Boros 上线过的市场', '数字是市场个数，每个到期日、每种抵押品各算一个。项目 1 用的是 Hyperliquid 的 BTC、ETH、HYPE')
     for j, k in enumerate(coins): s.t(230 + j * 150 + 73, 94, k, 13, INK, 600, 'middle')
     for i, e in enumerate(ex):
         y = 104 + i * 40; s.t(28, y + 24, e, 14, INK)

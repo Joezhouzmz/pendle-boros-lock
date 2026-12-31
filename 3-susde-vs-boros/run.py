@@ -1,8 +1,8 @@
 """sUSDe on Pendle vs Boros. 1) sUSDe yield vs BTC/ETH funding. 2) daily entries, held to Pendle expiry:
  long = buy YT (pay implied, get 95% of realised yield) + sell Boros fixed x beta; opposite = buy PT + buy Boros fixed x beta vs simply holding sUSDe."""
+import sys, os; sys.path[:0] = [os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', d) for d in ('shared', '4-two-collaterals')]
 from lib import *
 import urllib.request, datetime as dt, time
-from t1_small import I
 def g(u):
     for k in range(5):
         try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'research/1.0'}),timeout=40))

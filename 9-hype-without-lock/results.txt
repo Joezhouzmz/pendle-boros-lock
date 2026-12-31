@@ -1,0 +1,82 @@
+{'STRC': 3, 'BNB': 10, 'MON': 1, 'HYPE': 29, 'KAITO': 4, 'TSLA': 1, 'NVDA': 3, 'GOOGL': 2, 'ENA': 6, 'BERA': 2}
+
+STRC markets 3 days 174 | net/capital mean over markets 5.4%/yr, with top-up capital 5.3, share >4.6%: 1/3
+   STRCx                  26-08-27 done n  60 PT  22.3 funding   -3.0 net mean  +11.1 | with top-up capital  +11.0 | min   +4.7 | price rise vs entry med 11% max 31%
+   STRCx                  26-11-26 done n  80 PT  21.1 funding  -16.3 net mean   +1.0 | with top-up capital   +1.0 | min   -7.1 | price rise vs entry med 2% max 4%
+   STRCx                  27-02-25 open n  34 PT  18.3 funding  -11.3 net mean   +4.1 | with top-up capital   +4.1 | min   -6.9 | price rise vs entry med 5% max 16%
+
+BNB markets 10 days 2040 | net/capital mean over markets 7.6%/yr, with top-up capital 6.3, share >4.6%: 8/10
+   slisBNB                25-04-24 done n  76 PT  18.0 funding  -10.0 net mean   +5.0 | with top-up capital   +5.0 | min   +0.6 | price rise vs entry med 7% max 29%
+   vBNB                   25-06-26 done n 231 PT   5.7 funding   -0.9 net mean   +2.7 | with top-up capital   +2.6 | min   -1.6 | price rise vs entry med 12% max 44%
+   ankrBNB                25-06-26 done n 702 PT   3.1 funding   +3.1 net mean   +4.5 | with top-up capital   +2.9 | min   -2.7 | price rise vs entry med 38% max 287%
+   asBNB                  25-07-24 done n 114 PT  11.9 funding   +8.1 net mean  +15.7 | with top-up capital  +14.1 | min  +11.3 | price rise vs entry med 26% max 47%
+   ynBNBx                 25-10-16 done n 171 PT  11.1 funding   +9.3 net mean  +15.3 | with top-up capital   +9.7 | min   +9.4 | price rise vs entry med 100% max 138%
+   slisBNB                25-10-30 done n 182 PT   7.3 funding   +6.9 net mean  +10.2 | with top-up capital   +6.4 | min   -1.4 | price rise vs entry med 90% max 135%
+   ynBNBx                 26-04-16 done n 161 PT   3.8 funding   +3.6 net mean   +5.1 | with top-up capital   +5.1 | min   +1.5 | price rise vs entry med 7% max 18%
+   slisBNB                26-06-25 done n 241 PT   4.0 funding   +5.3 net mean   +6.8 | with top-up capital   +6.7 | min   -0.2 | price rise vs entry med 12% max 28%
+   slisBNB                26-10-29 done n 114 PT   1.4 funding   +8.6 net mean   +6.3 | with top-up capital   +5.7 | min   +0.6 | price rise vs entry med 26% max 48%
+   slisBNB                27-04-15 open n  48 PT   1.0 funding   +5.6 net mean   +4.7 | with top-up capital   +4.7 | min   +3.6 | price rise vs entry med 4% max 22%
+
+MON markets 1 days 123 | net/capital mean over markets 16.0%/yr, with top-up capital 14.8, share >4.6%: 1/1
+   shMON                  27-03-18 open n 123 PT  13.1 funding   +8.0 net mean  +16.0 | with top-up capital  +14.8 | min  +13.5 | price rise vs entry med 15% max 69%
+
+HYPE markets 29 days 3097 | net/capital mean over markets 12.5%/yr, with top-up capital 11.2, share >4.6%: 29/29
+   liquidHYPE             25-10-30 done n  79 PT   8.8 funding  +12.6 net mean  +15.8 | with top-up capital  +14.2 | min   +6.0 | price rise vs entry med 27% max 61%
+   HYPED                  25-11-06 done n  30 PT  13.4 funding  +10.9 net mean  +16.4 | with top-up capital  +15.3 | min  +12.4 | price rise vs entry med 17% max 42%
+   LHYPE                  25-11-13 done n  80 PT  11.8 funding  +12.1 net mean  +17.2 | with top-up capital  +16.0 | min  +12.7 | price rise vs entry med 25% max 47%
+   vkHYPE                 25-11-13 done n  79 PT  12.7 funding  +12.1 net mean  +17.4 | with top-up capital  +16.2 | min   +9.4 | price rise vs entry med 24% max 47%
+   kHYPE                  25-11-13 done n  94 PT   8.8 funding  +12.3 net mean  +14.8 | with top-up capital  +13.4 | min   +6.2 | price rise vs entry med 27% max 61%
+   hyWHYPE(mHYPE)-4       25-11-20 done n  74 PT  11.5 funding  +12.9 net mean  +17.2 | with top-up capital  +16.3 | min  +11.4 | price rise vs entry med 13% max 42%
+   hakHYPE                25-11-20 done n  36 PT  16.0 funding  +12.3 net mean  +19.5 | with top-up capital  +18.5 | min  +14.9 | price rise vs entry med 12% max 42%
+   haHYPE                 25-11-20 done n  65 PT  15.3 funding  +12.8 net mean  +20.6 | with top-up capital  +19.8 | min  +14.7 | price rise vs entry med 11% max 42%
+   hHyperEvmWHYPE         25-12-18 done n 115 PT   9.9 funding  +12.7 net mean  +15.7 | with top-up capital  +14.9 | min   +8.0 | price rise vs entry med 12% max 47%
+   hbHYPE                 25-12-18 done n 128 PT  11.5 funding  +12.8 net mean  +17.5 | with top-up capital  +16.2 | min   +7.8 | price rise vs entry med 14% max 61%
+   hwHYPE                 25-12-18 done n 108 PT  11.2 funding  +12.6 net mean  +16.9 | with top-up capital  +16.2 | min   +7.7 | price rise vs entry med 11% max 47%
+   haHYPE                 26-01-22 done n  51 PT   5.0 funding  +11.7 net mean  +11.5 | with top-up capital  +11.4 | min   +7.5 | price rise vs entry med 9% max 26%
+   hakHYPE                26-01-22 done n  51 PT   3.8 funding  +11.7 net mean  +11.0 | with top-up capital  +10.9 | min   +8.0 | price rise vs entry med 9% max 26%
+   liquidHYPE             26-01-29 done n  91 PT   3.9 funding  +12.0 net mean  +11.4 | with top-up capital  +10.7 | min   +7.1 | price rise vs entry med 19% max 55%
+   hyWHYPE(mHYPE)-4       26-02-19 done n  88 PT   7.0 funding  +10.9 net mean  +12.5 | with top-up capital  +10.9 | min   +8.4 | price rise vs entry med 35% max 83%
+   stHYPE                 26-02-26 done n 171 PT   5.8 funding  +10.3 net mean  +12.0 | with top-up capital  +11.0 | min   +2.4 | price rise vs entry med 24% max 83%
+   vkHYPE                 26-03-19 done n 116 PT   3.6 funding   +7.3 net mean   +7.2 | with top-up capital   +5.7 | min   +0.9 | price rise vs entry med 49% max 109%
+   kHYPE                  26-03-19 done n 116 PT   3.0 funding   +7.3 net mean   +6.7 | with top-up capital   +5.3 | min   +0.2 | price rise vs entry med 49% max 109%
+   beHYPE                 26-03-19 done n 171 PT   3.0 funding   +8.2 net mean   +8.4 | with top-up capital   +7.3 | min   +0.0 | price rise vs entry med 38% max 109%
+   LHYPE                  26-05-28 done n 184 PT   4.9 funding   +7.1 net mean   +8.5 | with top-up capital   +5.1 | min   +2.5 | price rise vs entry med 98% max 209%
+   hwHYPE                 26-06-25 done n 158 PT   4.4 funding   +9.5 net mean  +10.0 | with top-up capital   +6.0 | min   +6.3 | price rise vs entry med 104% max 267%
+   haHYPE                 26-07-30 done n 177 PT   4.1 funding   +9.5 net mean   +9.7 | with top-up capital   +6.6 | min   +4.1 | price rise vs entry med 87% max 259%
+   stHYPE                 26-08-27 done n 179 PT   3.4 funding  +10.8 net mean  +10.0 | with top-up capital   +6.9 | min   +8.6 | price rise vs entry med 88% max 218%
+   vkHYPE                 26-09-24 done n 112 PT   3.4 funding  +10.5 net mean   +9.4 | with top-up capital   +7.3 | min   +5.0 | price rise vs entry med 53% max 88%
+   kHYPE                  26-09-24 done n 112 PT   2.4 funding  +10.5 net mean   +8.8 | with top-up capital   +6.8 | min   +4.2 | price rise vs entry med 53% max 88%
+   stHYPE                 27-01-28 open n 114 PT   2.1 funding   +9.6 net mean   +8.5 | with top-up capital   +8.3 | min   +7.0 | price rise vs entry med 14% max 27%
+   haHYPE                 27-01-28 open n 141 PT   3.4 funding   +9.7 net mean   +9.8 | with top-up capital   +9.1 | min   +8.5 | price rise vs entry med 16% max 88%
+   kHYPE                  27-03-25 open n  89 PT   1.9 funding   +9.6 net mean   +8.6 | with top-up capital   +8.5 | min   +7.8 | price rise vs entry med 12% max 27%
+   vkHYPE                 27-03-25 open n  88 PT   2.2 funding   +9.6 net mean   +8.8 | with top-up capital   +8.7 | min   +8.0 | price rise vs entry med 12% max 27%
+
+KAITO markets 4 days 576 | net/capital mean over markets 3.1%/yr, with top-up capital 2.4, share >4.6%: 3/4
+   sKAITO                 25-07-31 done n  93 PT  40.1 funding  -15.5 net mean  +16.2 | with top-up capital  +17.2 | min  -17.1 | price rise vs entry med 26% max 252%
+   sKAITO                 26-01-29 done n 171 PT  52.2 funding -116.4 net mean  -50.5 | with top-up capital  -44.0 | min -117.7 | price rise vs entry med 30% max 74%
+   sKAITO                 26-07-30 done n 168 PT  26.6 funding   -4.5 net mean  +14.8 | with top-up capital   +5.4 | min   -0.0 | price rise vs entry med 221% max 370%
+   sKAITO                 27-01-28 open n 144 PT  35.3 funding   -3.5 net mean  +31.8 | with top-up capital  +31.0 | min  -35.2 | price rise vs entry med 7% max 37%
+
+TSLA markets 1 days 70 | net/capital mean over markets 15.4%/yr, with top-up capital 15.3, share >4.6%: 1/1
+   superTSLA              27-04-08 open n  70 PT  15.6 funding   +4.1 net mean  +15.4 | with top-up capital  +15.3 | min   +9.2 | price rise vs entry med 13% max 27%
+
+NVDA markets 3 days 155 | net/capital mean over markets 9.1%/yr, with top-up capital 9.0, share >4.6%: 2/3
+   NVDA                   26-10-15 done n  22 PT   7.5 funding   +6.0 net mean   +6.3 | with top-up capital   +6.3 | min   +0.2 | price rise vs entry med 9% max 15%
+   NVDAc                  27-01-07 open n  63 PT   0.7 funding   +8.3 net mean   +4.2 | with top-up capital   +4.2 | min   -1.4 | price rise vs entry med 5% max 32%
+   superNVDA              27-04-08 open n  70 PT  13.5 funding   +8.3 net mean  +16.6 | with top-up capital  +16.5 | min  +12.2 | price rise vs entry med 5% max 32%
+
+GOOGL markets 2 days 101 | net/capital mean over markets 8.1%/yr, with top-up capital 8.1, share >4.6%: 1/2
+   GOOGLc                 26-12-24 done n  56 PT   0.2 funding   +8.0 net mean   +2.3 | with top-up capital   +2.3 | min   -4.5 | price rise vs entry med 5% max 12%
+   yGOOGLc                27-01-07 open n  45 PT  15.5 funding   +7.0 net mean  +14.0 | with top-up capital  +14.0 | min   +9.2 | price rise vs entry med 7% max 14%
+
+ENA markets 6 days 710 | net/capital mean over markets 14.4%/yr, with top-up capital 10.3, share >4.6%: 5/6
+   sENA                   25-04-24 done n 183 PT  44.9 funding  -14.1 net mean  +22.9 | with top-up capital  +18.4 | min  +13.4 | price rise vs entry med 24% max 391%
+   sENA                   25-09-25 done n 161 PT  26.3 funding   +5.5 net mean  +23.3 | with top-up capital  +13.2 | min   +1.5 | price rise vs entry med 141% max 267%
+   sENA                   25-11-27 done n  64 PT  17.5 funding  -12.8 net mean   +1.7 | with top-up capital   +1.8 | min   -5.7 | price rise vs entry med 10% max 45%
+   sENA                   26-02-05 done n  73 PT  17.1 funding   +2.5 net mean  +13.1 | with top-up capital  +12.7 | min   +2.2 | price rise vs entry med 11% max 33%
+   sENA                   26-04-30 done n  78 PT  12.9 funding   +0.2 net mean   +6.9 | with top-up capital   +6.2 | min   +3.4 | price rise vs entry med 30% max 71%
+   sENA                   26-09-24 done n 151 PT  13.7 funding  +13.1 net mean  +18.7 | with top-up capital   +9.8 | min  +14.7 | price rise vs entry med 149% max 224%
+
+BERA markets 2 days 270 | net/capital mean over markets -11.0%/yr, with top-up capital -10.0, share >4.6%: 0/2
+   iBERA                  25-06-26 done n  79 PT  13.4 funding  -38.6 net mean  -18.6 | with top-up capital  -17.4 | min  -34.7 | price rise vs entry med 14% max 64%
+   dWBERA                 25-10-30 done n 191 PT  31.7 funding  -35.6 net mean   -3.4 | with top-up capital   -2.6 | min  -20.2 | price rise vs entry med 31% max 94%

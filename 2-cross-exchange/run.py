@@ -1,10 +1,11 @@
-"""Locked return after costs, held to maturity. All rates annualised, in pp.
-A: long spot + short perp + short Boros funding. B: short perp rich venue + long perp cheap venue + short Boros spread."""
+"""Cross-exchange funding difference, locked on Boros: short the perp on the expensive exchange, long on the cheap one, sell the spread on Boros.
+Locked return after costs, held to maturity, annualised % on capital, from daily closes."""
+import sys, os; sys.path[:0] = [os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', d) for d in ('shared', '4-two-collaterals')]
 import json, collections, statistics as st, datetime as dt, sys
 R=json.load(open('data/more/boros.json')); DAY=86400
 NOW=max(t for m in R for t,_,_ in m['px'])
 HAIR=0.0010            # assume we sell 0.10 pp below the daily close
-CAP_A=1.25; CAP_B=0.70 # capital per $1 notional (assumption: spot+perp margin / two perp legs ~3x + Boros)
+CAP_B=0.70 # capital per $1 notional (assumption: two perp legs ~3x + Boros)
 def month(t): return dt.datetime.fromtimestamp(t,dt.timezone.utc).strftime('%Y-%m')
 def day(t): return dt.datetime.fromtimestamp(t,dt.timezone.utc).strftime('%Y-%m-%d')
 def asset(n): return next((a for a in('HYPE','BTC','ETH') if a in n),None)
@@ -25,15 +26,6 @@ def show(tag,g):
     s=f"{tag:34s} n={len(g):4d} fixed med {100*st.median([r[2] for r in g]):6.2f} | locked net/capital p25 {q(lk,.25):6.2f} med {st.median(lk):6.2f} p75 {q(lk,.75):6.2f} p95 {q(lk,.95):6.2f} | >=6%: {sum(x>=6 for x in lk)/len(lk):4.0%} >=10%: {sum(x>=10 for x in lk)/len(lk):4.0%}"
     if done: s+=f" | matured n={len(done)} locked {st.mean([r[3] for r in done]):5.2f} vs floating {st.mean([r[4] for r in done]):5.2f}"
     print(s)
-for name,bps in(('A taker 23bp',23),('A maker 11bp',11)):
-    print('==',name); 
-    for a in('HYPE','BTC','ETH'):
-        L=[(m,rows(m,bps,CAP_A)) for m in R if m['name'].startswith('Hyperliquid') and ' - ' not in m['name'] and asset(m['name'])==a]
-        show(a+' all',[r for _,x in L for r in x])
-        if bps==23:
-            by=collections.defaultdict(list)
-            for m,x in L: by[day(m['mat'])]+=x
-            for k in sorted(by): show('  mat '+k,by[k])
 for name,bps in(('B taker 19bp',19),('B maker 7bp',7)):
     print('==',name)
     by=collections.defaultdict(list)

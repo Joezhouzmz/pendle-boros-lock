@@ -1,0 +1,36 @@
+== B taker 19bp
+2leg HL-Binance BTC                n= 146 fixed med   2.04 | locked net/capital p25  -2.15 med  -0.49 p75   0.61 p95   1.67 | >=6%:   0% >=10%:   0% | matured n=130 locked -0.81 vs floating  0.67
+2leg HL-Binance ETH                n= 255 fixed med   2.72 | locked net/capital p25  -0.28 med   0.93 p75   1.90 p95   3.08 | >=6%:   0% >=10%:   0% | matured n=237 locked  0.76 vs floating  1.96
+2leg HL-Bybit HYPE                 n= 114 fixed med   5.09 | locked net/capital p25   1.81 med   3.31 p75   4.59 p95   5.67 | >=6%:   4% >=10%:   0% | matured n=102 locked  3.09 vs floating  4.36
+2leg HL-Gate BTC                   n= 150 fixed med   2.84 | locked net/capital p25   0.12 med   0.96 p75   1.61 p95   2.26 | >=6%:   0% >=10%:   0% | matured n=133 locked  0.76 vs floating  2.37
+2leg HL-Gate ETH                   n= 180 fixed med   3.24 | locked net/capital p25   1.01 med   1.64 p75   2.15 p95   2.85 | >=6%:   0% >=10%:   0% | matured n=159 locked  1.36 vs floating  2.92
+2leg HL-Gate HYPE                  n=  39 fixed med   4.58 | locked net/capital p25   0.69 med   2.17 p75   3.74 p95   6.32 | >=6%:   5% >=10%:   0% | matured n=39 locked  2.23 vs floating  4.71
+2leg HL-KuCoin BTC                 n= 122 fixed med   2.87 | locked net/capital p25  -0.78 med   0.65 p75   2.17 p95   3.67 | >=6%:   1% >=10%:   0% | matured n=122 locked  0.73 vs floating  1.48
+2leg HL-KuCoin ETH                 n= 105 fixed med   2.77 | locked net/capital p25  -1.24 med   0.41 p75   1.78 p95   3.22 | >=6%:   0% >=10%:   0% | matured n=105 locked  0.19 vs floating  1.19
+2leg HL-Lighter BTC                n=  65 fixed med   0.19 | locked net/capital p25  -4.00 med  -3.06 p75  -1.91 p95  -1.18 | >=6%:   0% >=10%:   0% | matured n=48 locked -3.38 vs floating -3.97
+2leg HL-Lighter ETH                n= 167 fixed med   0.57 | locked net/capital p25  -3.87 med  -2.48 p75  -1.55 p95   0.27 | >=6%:   0% >=10%:   0% | matured n=146 locked -2.63 vs floating -3.04
+2leg HL-OKX BTC                    n= 119 fixed med   2.35 | locked net/capital p25  -1.62 med  -0.06 p75   1.11 p95   1.93 | >=6%:   0% >=10%:   0% | matured n=101 locked -0.41 vs floating  1.69
+2leg HL-OKX ETH                    n= 173 fixed med   2.97 | locked net/capital p25  -0.01 med   1.20 p75   1.94 p95   2.95 | >=6%:   0% >=10%:   0% | matured n=154 locked  0.81 vs floating  2.73
+Hyperliquid BTC - Bybit BTCUSDT    n=  11 fixed med   2.89 | locked net/capital p25   0.68 med   0.90 p75   1.00 p95   1.37 | >=6%:   0% >=10%:   0%
+Hyperliquid BTC - Gate BTCUSDT     n= 109 fixed med   2.68 | locked net/capital p25   0.45 med   1.00 p75   1.41 p95   1.92 | >=6%:   0% >=10%:   0% | matured n=60 locked  0.40 vs floating  1.04
+Hyperliquid ETH - Gate ETHUSDT     n= 114 fixed med   3.01 | locked net/capital p25   0.86 med   1.44 p75   1.75 p95   2.20 | >=6%:   0% >=10%:   0% | matured n=63 locked  0.79 vs floating  2.05
+Hyperliquid ETH - OKX ETHUSDT      n=  29 fixed med   3.16 | locked net/capital p25   1.26 med   1.74 p75   2.13 p95   2.26 | >=6%:   0% >=10%:   0%
+B ALL                              n=1898 fixed med   2.76 | locked net/capital p25  -1.05 med   0.82 p75   1.74 p95   3.32 | >=6%:   0% >=10%:   0% | matured n=1599 locked  0.32 vs floating  1.51
+== B maker 7bp
+2leg HL-Binance BTC                n= 146 fixed med   2.04 | locked net/capital p25  -0.06 med   1.15 p75   2.10 p95   3.12 | >=6%:   0% >=10%:   0% | matured n=130 locked  1.06 vs floating  2.53
+2leg HL-Binance ETH                n= 255 fixed med   2.72 | locked net/capital p25   1.59 med   2.38 p75   3.22 p95   4.05 | >=6%:   0% >=10%:   0% | matured n=237 locked  2.40 vs floating  3.60
+2leg HL-Bybit HYPE                 n= 114 fixed med   5.09 | locked net/capital p25   4.18 med   5.46 p75   6.50 p95   7.44 | >=6%:  36% >=10%:   1% | matured n=102 locked  5.26 vs floating  6.52
+2leg HL-Gate BTC                   n= 150 fixed med   2.84 | locked net/capital p25   2.05 med   2.68 p75   3.12 p95   3.67 | >=6%:   0% >=10%:   0% | matured n=133 locked  2.54 vs floating  4.15
+2leg HL-Gate ETH                   n= 180 fixed med   3.24 | locked net/capital p25   2.64 med   3.20 p75   3.66 p95   4.18 | >=6%:   0% >=10%:   0% | matured n=159 locked  3.07 vs floating  4.63
+2leg HL-Gate HYPE                  n=  39 fixed med   4.58 | locked net/capital p25   3.09 med   4.57 p75   6.08 p95   8.50 | >=6%:  26% >=10%:   0% | matured n=39 locked  4.44 vs floating  6.93
+2leg HL-KuCoin BTC                 n= 122 fixed med   2.87 | locked net/capital p25   1.20 med   2.41 p75   3.70 p95   5.35 | >=6%:   2% >=10%:   0% | matured n=122 locked  2.60 vs floating  3.35
+2leg HL-KuCoin ETH                 n= 105 fixed med   2.77 | locked net/capital p25   1.07 med   2.29 p75   3.65 p95   4.58 | >=6%:   1% >=10%:   0% | matured n=105 locked  2.15 vs floating  3.15
+2leg HL-Lighter BTC                n=  65 fixed med   0.19 | locked net/capital p25  -1.95 med  -1.39 p75  -0.29 p95   0.39 | >=6%:   0% >=10%:   0% | matured n=48 locked -1.47 vs floating -2.07
+2leg HL-Lighter ETH                n= 167 fixed med   0.57 | locked net/capital p25  -1.71 med  -0.84 p75   0.13 p95   1.83 | >=6%:   0% >=10%:   0% | matured n=146 locked -0.76 vs floating -1.18
+2leg HL-OKX BTC                    n= 119 fixed med   2.35 | locked net/capital p25   0.71 med   1.71 p75   2.50 p95   3.77 | >=6%:   0% >=10%:   0% | matured n=101 locked  1.58 vs floating  3.68
+2leg HL-OKX ETH                    n= 173 fixed med   2.97 | locked net/capital p25   1.87 med   2.74 p75   3.55 p95   4.97 | >=6%:   1% >=10%:   0% | matured n=154 locked  2.67 vs floating  4.59
+Hyperliquid BTC - Bybit BTCUSDT    n=  11 fixed med   2.89 | locked net/capital p25   2.44 med   2.61 p75   2.86 p95   2.98 | >=6%:   0% >=10%:   0%
+Hyperliquid BTC - Gate BTCUSDT     n= 109 fixed med   2.68 | locked net/capital p25   2.13 med   2.42 p75   2.74 p95   3.16 | >=6%:   0% >=10%:   0% | matured n=60 locked  2.30 vs floating  2.94
+Hyperliquid ETH - Gate ETHUSDT     n= 114 fixed med   3.01 | locked net/capital p25   2.44 med   2.88 p75   3.10 p95   3.47 | >=6%:   0% >=10%:   0% | matured n=63 locked  2.68 vs floating  3.94
+Hyperliquid ETH - OKX ETHUSDT      n=  29 fixed med   3.16 | locked net/capital p25   2.96 med   3.10 p75   3.20 p95   3.42 | >=6%:   0% >=10%:   0%
+B ALL                              n=1898 fixed med   2.76 | locked net/capital p25   1.09 med   2.45 p75   3.25 p95   5.22 | >=6%:   3% >=10%:   0% | matured n=1599 locked  2.18 vs floating  3.36

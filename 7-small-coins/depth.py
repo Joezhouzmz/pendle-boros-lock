@@ -1,4 +1,5 @@
 """Order-book depth for the small-coin cross-venue episodes that looked good (hourly archive)."""
+import sys, os; sys.path[:0] = [os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', d) for d in ('shared', '4-two-collaterals')]
 from lib import *
 import urllib.request, bisect
 from xcoll import walk, get, B, fby, C

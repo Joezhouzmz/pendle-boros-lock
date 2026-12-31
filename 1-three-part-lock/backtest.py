@@ -9,7 +9,7 @@ does not depend on the price or on funding. One entry per day and market, at the
   result      = (fixed + PT - Boros fees) x time - trading costs, divided by capital, annualised over the days money is tied up
 """
 import bisect, collections, csv, datetime as dt, glob, io, json, os, statistics as st, zipfile
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); RAW = os.path.join(ROOT, 'data', 'raw'); OUT = os.path.join(ROOT, 'results')
+ROOT = os.path.dirname(os.path.abspath(__file__)); RAW = os.path.join(ROOT, '..', 'data', 'raw'); OUT = os.path.join(ROOT, 'results')
 DAY = 86400
 SIZE = 2500.          # dollars of funding sold per entry
 CAPITAL = 1.25        # dollars tied up per $1 notional: $1 of coin + $0.25 margin (perp + Boros)

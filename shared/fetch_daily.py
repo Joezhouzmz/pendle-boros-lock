@@ -1,6 +1,7 @@
 """Read-only: download Boros daily fixed APR + floating funding for every market (public API, no key)."""
 import json, time, urllib.request, urllib.parse, urllib.error
-OUT='data/more/'
+import os
+OUT='data/more/'; os.makedirs(OUT,exist_ok=True)
 B='https://api-boros.pendle.finance/apis/v1'
 def g(p,**k):
     u=B+p+'?'+urllib.parse.urlencode(k)

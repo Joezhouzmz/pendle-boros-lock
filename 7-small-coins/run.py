@@ -1,4 +1,5 @@
 """Small-coin Boros markets. (a) cross-venue lock at executable bid/ask, (b) fixed bid/ask vs realised funding, (c) spot + short perp + Boros. Daily entry at first quote after 12:00 UTC."""
+import sys, os; sys.path[:0] = [os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', d) for d in ('shared', '4-two-collaterals')]
 from lib import *
 FN={'KuCoin':'Kucoin'}
 FA={}
@@ -12,7 +13,7 @@ def daily(i):
     for ts,b,a,mk,oi,_ in quotes(i):
         if ts%DAY>=43200 and ts//DAY not in d and b is not None and a is not None and a>b: d[ts//DAY]=(ts,b,a,oi)
     return d
-I={i:info(i) for i in M}; S={i:k for i,k in I.items() if not k['spread']}
+S={i:k for i,k in I.items() if not k['spread']}
 BIG=('BTC','ETH','HYPE'); D={}
 if __name__=='__main__':
     print('== (b) fixed vs realised, held to maturity, >=5 days left; pp annualised after Boros fee; and return on notional in bp')

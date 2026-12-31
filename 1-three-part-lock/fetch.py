@@ -1,4 +1,4 @@
-"""Download everything the main backtest needs (public endpoints, no key, read-only). a few minutes, ~50 MB into data/raw/.
+"""Download everything the backtest needs (public endpoints, no key, read-only). a few minutes, ~50 MB into data/raw/.
 
   Boros   market list + official hourly order-book archive (Hyperliquid BTC / ETH / HYPE funding markets)
   Pendle  daily implied APY of every HYPE principal token (PT)

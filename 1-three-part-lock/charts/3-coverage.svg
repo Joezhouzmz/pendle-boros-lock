@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 424" width="860" height="424" role="img" font-family="-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif"><title>Boros 上线过的市场</title><rect width="860" height="424" rx="8" fill="#ffffff"/><text x="28.0" y="38.0" font-size="18" fill="#191919" font-weight="600" text-anchor="start">Boros 上线过的市场</text>
-<text x="28.0" y="61.0" font-size="13" fill="#666666" font-weight="400" text-anchor="start">数字是市场个数，每个到期日、每种抵押品各算一个。主回测用的是 Hyperliquid 的 BTC、ETH、HYPE</text>
+<text x="28.0" y="61.0" font-size="13" fill="#666666" font-weight="400" text-anchor="start">数字是市场个数，每个到期日、每种抵押品各算一个。项目 1 用的是 Hyperliquid 的 BTC、ETH、HYPE</text>
 <text x="303.0" y="94.0" font-size="13" fill="#191919" font-weight="600" text-anchor="middle">BTC</text>
 <text x="453.0" y="94.0" font-size="13" fill="#191919" font-weight="600" text-anchor="middle">ETH</text>
 <text x="603.0" y="94.0" font-size="13" fill="#191919" font-weight="600" text-anchor="middle">HYPE</text>

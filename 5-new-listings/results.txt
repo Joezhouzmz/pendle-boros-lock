@@ -1,0 +1,10 @@
+hour  1: n 108 clusters 16 | deviation med 0.51pp p95 1.56 | net bp mean -14.0 med -11.5 win 24% t(cluster) -1.77 | gross mean -1.1 | spread med 0.31pp, 7d later 0.16pp
+     deviation>=1pp: n 26 net mean -22.1 win 27% OI med 0
+hour  6: n 108 clusters 16 | deviation med 0.52pp p95 1.67 | net bp mean -13.2 med -9.7 win 28% t(cluster) -2.34 | gross mean -0.3 | spread med 0.30pp, 7d later 0.16pp
+     deviation>=1pp: n 20 net mean -23.3 win 30% OI med 0
+hour 24: n 109 clusters 16 | deviation med 0.38pp p95 1.44 | net bp mean -13.5 med -13.3 win 21% t(cluster) -0.78 | gross mean -0.7 | spread med 0.26pp, 7d later 0.16pp
+     deviation>=1pp: n 18 net mean -13.3 win 22% OI med 1
+hour 72: n 107 clusters 16 | deviation med 0.43pp p95 1.51 | net bp mean -14.1 med -11.1 win 20% t(cluster) -1.65 | gross mean -2.2 | spread med 0.18pp, 7d later 0.16pp
+     deviation>=1pp: n 19 net mean 7.6 win 42% OI med 11
+[(118.64190095279217, 127.57948172301704, 1.236862964623397, 'ETH', '2026-06', 'Hyperliquid ETH 31 Jul 2026', 194.829274), (116.6462253150544, 124.13409865886754, 0.7699780653810315, 'BTC', '2026-07', 'KuCoin BTCUSDT 28 Aug 2026', 0.16643), (47.51523037241904, 56.452811142643895, 1.7895823723473667, 'BTC', '2026-06', 'Binance BTCUSDT 31 Jul 2026', 12.44468686754848), (40.875709195422864, 52.136055266078955, 0.5764036709689745, 'BTC', '2026-07', 'KuCoin BTCUSDT 25 Sep 2026', 0.0003), (37.18448646981737, 71.21768574927782, 1.1903286485215145, 'ETH', '2025-08', 'Binance ETHUSDT 26 Dec 2025', 25)]
+[(-281.052482749194, -215.68812604760922, 31.444721922234, 'BRENTOIL', '2026-10', 'Hyperliquid xyz:BRENTOIL 18 Nov 2026', 0), (-109.80093171470983, -89.75545226265504, 0.649253744497319, 'BTC', '2026-03', 'Binance BTCUSDT 26 Jun 2026', 7.913359032981078), (-77.17529818715282, -57.12981873509801, 0.005215640278094513, 'ETH', '2026-03', 'Hyperliquid ETH 26 Jun 2026', 680.569216092491)]

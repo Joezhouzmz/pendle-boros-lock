@@ -1,0 +1,119 @@
+== (b) fixed vs realised, held to maturity, >=5 days left; pp annualised after Boros fee; and return on notional in bp
+BNB       maturities  2 days  130 spread med  0.06pp | sell fixed  +1.42 t=+nan | buy fixed  -1.79 t=+nan | win months sell 1/2 buy 1/2
+      buy by month {'2026-02': -4.1, '2026-03': 0.5}
+BRENTOIL  maturities 10 days  368 spread med  5.00pp | sell fixed  +0.33 t=+0.05 | buy fixed  -7.68 t=-1.13 | win months sell 4/10 buy 4/10
+      buy by month {'2026-03': 11.4, '2026-04': -12.1, '2026-05': 4.0, '2026-06': 23.9, '2026-07': 2.5, '2026-08': -28.7, '2026-09': -51.5, '2026-10': -19.2, '2026-11': -1.3, '2026-12': -5.8}
+BTC       maturities 16 days 3521 spread med  0.13pp | sell fixed  +0.32 t=+0.75 | buy fixed  -0.80 t=-1.90 | win months sell 10/16 buy 4/16
+CLOIL     maturities  5 days  206 spread med  3.34pp | sell fixed  -0.97 t=-0.12 | buy fixed  -4.29 t=-0.55 | win months sell 2/5 buy 2/5
+      buy by month {'2026-03': -10.3, '2026-04': -28.4, '2026-05': -7.5, '2026-06': 14.8, '2026-07': 10.0}
+ETH       maturities 16 days 3953 spread med  0.09pp | sell fixed  +0.44 t=+0.88 | buy fixed  -0.91 t=-1.84 | win months sell 9/16 buy 4/16
+HYPE      maturities 13 days  978 spread med  0.23pp | sell fixed  +0.16 t=+0.29 | buy fixed  -0.72 t=-1.35 | win months sell 6/13 buy 4/13
+NVDA      maturities  1 days   39 spread med  0.03pp | sell fixed -11.28 t=+nan | buy fixed +10.92 t=+nan | win months sell 0/1 buy 1/1
+      buy by month {'2026-02': 10.9}
+S&P500    maturities  3 days   84 spread med  0.62pp | sell fixed  -0.43 t=-0.18 | buy fixed  -1.47 t=-0.62 | win months sell 1/3 buy 2/3
+      buy by month {'2026-04': -6.2, '2026-05': 1.1, '2026-06': 0.7}
+SKHYNIX   maturities  1 days   11 spread med  5.90pp | sell fixed -12.36 t=+nan | buy fixed  +6.17 t=+nan | win months sell 0/1 buy 1/1
+      buy by month {'2026-08': 6.2}
+SOL       maturities  5 days  344 spread med  0.12pp | sell fixed  -0.92 t=-0.82 | buy fixed  +0.45 t=+0.41 | win months sell 3/5 buy 2/5
+      buy by month {'2026-03': -1.9, '2026-04': 4.0, '2026-05': -1.2, '2026-06': -0.6, '2026-07': 2.0}
+XAG       maturities  5 days  222 spread med  0.75pp | sell fixed  -1.04 t=-0.17 | buy fixed  -0.56 t=-0.09 | win months sell 1/5 buy 4/5
+      buy by month {'2026-02': 11.1, '2026-03': 1.5, '2026-04': -25.0, '2026-05': 3.9, '2026-06': 5.7}
+XAU       maturities  5 days  254 spread med  0.26pp | sell fixed  -0.39 t=-0.09 | buy fixed  -0.84 t=-0.19 | win months sell 1/5 buy 4/5
+      buy by month {'2026-02': 5.7, '2026-03': 0.2, '2026-04': -17.9, '2026-05': 4.6, '2026-06': 3.1}
+XRP       maturities  5 days  288 spread med  0.17pp | sell fixed  +1.90 t=+0.94 | buy fixed  -2.38 t=-1.18 | win months sell 4/5 buy 1/5
+      buy by month {'2026-02': -8.6, '2026-03': -0.5, '2026-04': 3.4, '2026-05': -1.7, '2026-06': -4.5}
+XYZ100    maturities  2 days   52 spread med  0.67pp | sell fixed  -3.37 t=+nan | buy fixed  +1.47 t=+nan | win months sell 1/2 buy 1/2
+      buy by month {'2026-04': -1.9, '2026-05': 4.8}
+== (a) cross-venue lock
+('BNB', 'Hyperliquid', 'Binance') days 31 gap med 3.50pp | yr% on capital taker med 2.3 p95 3.1 >=10%: 0% | maker med 3.8 >=10%: 0% | minOI med 1155
+('BNB', 'Lighter', 'Binance') days 4 gap med 1.62pp | yr% on capital taker med -1.7 p95 -1.0 >=10%: 0% | maker med 1.1 >=10%: 0% | minOI med 137712
+('BRENTOIL', 'Binance', 'Hyperliquid') days 34 gap med -4.77pp | yr% on capital taker med -6.7 p95 38.1 >=10%: 29% | maker med -4.7 >=10%: 32% | minOI med 4212
+('BRENTOIL', 'Hyperliquid', 'Binance') days 34 gap med -3.66pp | yr% on capital taker med -18.2 p95 7.1 >=10%: 3% | maker med -15.5 >=10%: 3% | minOI med 4212
+('BTC', 'Binance', 'Gate') days 206 gap med 0.49pp | yr% on capital taker med -2.3 p95 -0.5 >=10%: 0% | maker med -0.7 >=10%: 0% | minOI med 9
+('BTC', 'Binance', 'KuCoin') days 241 gap med 0.51pp | yr% on capital taker med -2.3 p95 0.5 >=10%: 0% | maker med -0.7 >=10%: 0% | minOI med 9
+('BTC', 'Binance', 'OKX') days 308 gap med 0.12pp | yr% on capital taker med -3.0 p95 -1.1 >=10%: 0% | maker med -1.3 >=10%: 0% | minOI med 9
+('BTC', 'Hyperliquid', 'Binance') days 877 gap med 1.99pp | yr% on capital taker med -0.2 p95 1.6 >=10%: 0% | maker med 1.3 >=10%: 0% | minOI med 28
+('BTC', 'Hyperliquid', 'Gate') days 407 gap med 2.78pp | yr% on capital taker med 0.9 p95 2.3 >=10%: 0% | maker med 2.7 >=10%: 0% | minOI med 16
+('BTC', 'Hyperliquid', 'KuCoin') days 434 gap med 2.33pp | yr% on capital taker med 0.5 p95 3.4 >=10%: 0% | maker med 2.1 >=10%: 0% | minOI med 17
+('BTC', 'Hyperliquid', 'Lighter') days 294 gap med 0.15pp | yr% on capital taker med -2.5 p95 -1.2 >=10%: 0% | maker med -1.0 >=10%: 0% | minOI med 3
+('BTC', 'Hyperliquid', 'OKX') days 608 gap med 2.12pp | yr% on capital taker med 0.0 p95 2.0 >=10%: 0% | maker med 1.6 >=10%: 0% | minOI med 9
+('BTC', 'KuCoin', 'Gate') days 160 gap med 0.14pp | yr% on capital taker med -3.1 p95 -1.1 >=10%: 0% | maker med -1.5 >=10%: 0% | minOI med 14
+('BTC', 'Lighter', 'Binance') days 147 gap med 1.70pp | yr% on capital taker med -0.5 p95 1.2 >=10%: 0% | maker med 0.9 >=10%: 0% | minOI med 3
+('BTC', 'Lighter', 'Gate') days 147 gap med 2.26pp | yr% on capital taker med 0.3 p95 1.8 >=10%: 0% | maker med 1.8 >=10%: 0% | minOI med 3
+('BTC', 'Lighter', 'KuCoin') days 115 gap med 2.10pp | yr% on capital taker med 0.2 p95 1.4 >=10%: 0% | maker med 1.8 >=10%: 0% | minOI med 3
+('BTC', 'Lighter', 'OKX') days 147 gap med 1.80pp | yr% on capital taker med -0.2 p95 1.3 >=10%: 0% | maker med 1.2 >=10%: 0% | minOI med 3
+('BTC', 'OKX', 'Binance') days 308 gap med -0.58pp | yr% on capital taker med -3.7 p95 -1.4 >=10%: 0% | maker med -2.1 >=10%: 0% | minOI med 9
+('BTC', 'OKX', 'Gate') days 179 gap med 0.21pp | yr% on capital taker med -2.7 p95 -1.1 >=10%: 0% | maker med -1.1 >=10%: 0% | minOI med 7
+('BTC', 'OKX', 'KuCoin') days 201 gap med -0.11pp | yr% on capital taker med -2.8 p95 -0.8 >=10%: 0% | maker med -1.4 >=10%: 0% | minOI med 8
+('CLOIL', 'Binance', 'Hyperliquid') days 34 gap med -0.66pp | yr% on capital taker med -7.7 p95 24.8 >=10%: 9% | maker med -4.7 >=10%: 15% | minOI med 8163
+('CLOIL', 'Hyperliquid', 'Binance') days 34 gap med -5.55pp | yr% on capital taker med -17.4 p95 5.1 >=10%: 0% | maker med -14.5 >=10%: 0% | minOI med 8163
+('ETH', 'Binance', 'Gate') days 223 gap med 0.25pp | yr% on capital taker med -2.4 p95 -1.0 >=10%: 0% | maker med -0.9 >=10%: 0% | minOI med 584
+('ETH', 'Binance', 'KuCoin') days 193 gap med -0.24pp | yr% on capital taker med -3.6 p95 -1.0 >=10%: 0% | maker med -1.8 >=10%: 0% | minOI med 372
+('ETH', 'Binance', 'OKX') days 461 gap med -0.05pp | yr% on capital taker med -2.9 p95 0.4 >=10%: 0% | maker med -1.4 >=10%: 0% | minOI med 808
+('ETH', 'Hyperliquid', 'Binance') days 914 gap med 2.60pp | yr% on capital taker med 1.1 p95 3.1 >=10%: 0% | maker med 2.4 >=10%: 0% | minOI med 1141
+('ETH', 'Hyperliquid', 'Gate') days 227 gap med 3.15pp | yr% on capital taker med 1.5 p95 2.7 >=10%: 0% | maker med 3.1 >=10%: 0% | minOI med 1063
+('ETH', 'Hyperliquid', 'KuCoin') days 193 gap med 2.69pp | yr% on capital taker med 0.6 p95 3.1 >=10%: 0% | maker med 2.4 >=10%: 0% | minOI med 394
+('ETH', 'Hyperliquid', 'Lighter') days 246 gap med 0.31pp | yr% on capital taker med -2.4 p95 0.1 >=10%: 0% | maker med -0.9 >=10%: 0% | minOI med 245
+('ETH', 'Hyperliquid', 'OKX') days 497 gap med 2.67pp | yr% on capital taker med 1.0 p95 4.7 >=10%: 0% | maker med 2.5 >=10%: 0% | minOI med 1427
+('ETH', 'KuCoin', 'Gate') days 147 gap med 0.12pp | yr% on capital taker med -3.1 p95 -1.2 >=10%: 0% | maker med -1.4 >=10%: 0% | minOI med 295
+('ETH', 'KuCoin', 'OKX') days 193 gap med -0.03pp | yr% on capital taker med -3.3 p95 -1.5 >=10%: 0% | maker med -1.6 >=10%: 0% | minOI med 372
+('ETH', 'Lighter', 'Binance') days 246 gap med 1.84pp | yr% on capital taker med -0.5 p95 1.7 >=10%: 0% | maker med 1.0 >=10%: 0% | minOI med 245
+('ETH', 'Lighter', 'Gate') days 201 gap med 2.44pp | yr% on capital taker med 0.5 p95 2.1 >=10%: 0% | maker med 2.0 >=10%: 0% | minOI med 190
+('ETH', 'Lighter', 'KuCoin') days 192 gap med 2.05pp | yr% on capital taker med -0.6 p95 2.1 >=10%: 0% | maker med 1.0 >=10%: 0% | minOI med 245
+('ETH', 'Lighter', 'OKX') days 246 gap med 2.01pp | yr% on capital taker med 0.1 p95 2.2 >=10%: 0% | maker med 1.4 >=10%: 0% | minOI med 237
+('ETH', 'OKX', 'Binance') days 461 gap med -0.39pp | yr% on capital taker med -3.6 p95 -0.5 >=10%: 0% | maker med -2.0 >=10%: 0% | minOI med 808
+('HYPE', 'Binance', 'OKX') days 4 gap med 2.67pp | yr% on capital taker med 0.2 p95 1.5 >=10%: 0% | maker med 3.1 >=10%: 0% | minOI med 2249228
+('HYPE', 'Bybit', 'Gate') days 70 gap med -0.47pp | yr% on capital taker med -4.6 p95 -2.1 >=10%: 0% | maker med -2.4 >=10%: 0% | minOI med 143764
+('HYPE', 'Hyperliquid', 'Binance') days 22 gap med 1.42pp | yr% on capital taker med -2.1 p95 -1.4 >=10%: 0% | maker med 0.3 >=10%: 0% | minOI med 3098325
+('HYPE', 'Hyperliquid', 'Bybit') days 190 gap med 4.32pp | yr% on capital taker med 2.4 p95 5.2 >=10%: 0% | maker med 4.6 >=10%: 0% | minOI med 345733
+('HYPE', 'Hyperliquid', 'Gate') days 70 gap med 4.25pp | yr% on capital taker med 1.6 p95 4.8 >=10%: 0% | maker med 4.1 >=10%: 0% | minOI med 174495
+('HYPE', 'Hyperliquid', 'OKX') days 15 gap med 5.18pp | yr% on capital taker med 2.9 p95 4.2 >=10%: 0% | maker med 5.9 >=10%: 0% | minOI med 32884
+('SOL', 'Hyperliquid', 'Lighter') days 97 gap med -0.60pp | yr% on capital taker med -5.1 p95 -0.3 >=10%: 0% | maker med -2.6 >=10%: 0% | minOI med 842261
+('SOL', 'Lighter', 'Hyperliquid') days 97 gap med 0.16pp | yr% on capital taker med -3.5 p95 3.0 >=10%: 0% | maker med -1.6 >=10%: 0% | minOI med 842261
+('XAG', 'Binance', 'Hyperliquid') days 38 gap med -0.46pp | yr% on capital taker med -7.6 p95 1.4 >=10%: 0% | maker med -4.8 >=10%: 0% | minOI med 74523
+('XAG', 'Hyperliquid', 'Binance') days 38 gap med -1.31pp | yr% on capital taker med -7.3 p95 1.7 >=10%: 0% | maker med -4.6 >=10%: 0% | minOI med 74523
+('XAU', 'Binance', 'Hyperliquid') days 48 gap med -2.15pp | yr% on capital taker med -8.1 p95 3.6 >=10%: 4% | maker med -6.0 >=10%: 4% | minOI med 194691
+('XAU', 'Binance', 'OKX') days 4 gap med -5.43pp | yr% on capital taker med 2.4 p95 14.9 >=10%: 25% | maker med 5.3 >=10%: 25% | minOI med 603338
+('XAU', 'Hyperliquid', 'Binance') days 48 gap med 1.36pp | yr% on capital taker med -4.1 p95 0.5 >=10%: 0% | maker med -1.4 >=10%: 0% | minOI med 194691
+('XAU', 'OKX', 'Binance') days 4 gap med 5.18pp | yr% on capital taker med -12.6 p95 3.0 >=10%: 0% | maker med -9.7 >=10%: 0% | minOI med 603338
+('XRP', 'Hyperliquid', 'Binance') days 58 gap med -0.13pp | yr% on capital taker med -3.2 p95 4.2 >=10%: 0% | maker med -1.2 >=10%: 0% | minOI med 262652
+('XRP', 'OKX', 'Binance') days 11 gap med 2.70pp | yr% on capital taker med -2.1 p95 -0.5 >=10%: 0% | maker med 0.5 >=10%: 0% | minOI med 25562
+top net bp on notional:
+[274.46, 286.46, 30.5, 0.381, 3453.955, 20563, 'Binance BZUSDT 21 May 2026'] ('BRENTOIL', 'Binance', 'Hyperliquid')
+[227.308, 239.308, 31.5, 0.315, 2732.535, 20562, 'Binance BZUSDT 21 May 2026'] ('BRENTOIL', 'Binance', 'Hyperliquid')
+[215.382, 227.382, 29.5, 0.32, 3453.955, 20564, 'Binance BZUSDT 21 May 2026'] ('BRENTOIL', 'Binance', 'Hyperliquid')
+[176.314, 188.314, 28.5, 0.28, 23812.65, 20565, 'Binance BZUSDT 21 May 2026'] ('BRENTOIL', 'Binance', 'Hyperliquid')
+[174.987, 186.987, 24.5, 0.319, 9420.168, 20569, 'Binance CLUSDT 21 May 2026'] ('CLOIL', 'Binance', 'Hyperliquid')
+[152.837, 164.837, 26.5, 0.24, 894227.887, 20512, 'Binance XAUUSDT 27 Mar 2026'] ('XAU', 'Binance', 'Hyperliquid')
+[150.237, 162.237, 34.5, 0.209, 400, 20559, 'Binance BZUSDT 21 May 2026'] ('BRENTOIL', 'Binance', 'Hyperliquid')
+[149.653, 161.653, 31.5, 0.225, 2479.365, 20562, 'Binance CLUSDT 21 May 2026'] ('CLOIL', 'Binance', 'Hyperliquid')
+[142.026, 154.026, 166.5, 0.038, 242.178, 20554, 'Hyperliquid ETH 25 Sep 2026'] ('ETH', 'Hyperliquid', 'Binance')
+[140.029, 152.029, 170.5, 0.037, 107.706, 20550, 'Hyperliquid ETH 25 Sep 2026'] ('ETH', 'Hyperliquid', 'Binance')
+[139.912, 151.912, 25.5, 0.23, 770512.305, 20513, 'Binance XAUUSDT 27 Mar 2026'] ('XAU', 'Binance', 'Hyperliquid')
+[139.872, 151.872, 163.5, 0.038, 283.937, 20557, 'Hyperliquid ETH 25 Sep 2026'] ('ETH', 'Hyperliquid', 'Binance')
+== (c) spot(7bp x2)+HL perp(4.5x2)+Boros short, held; capital 1.25
+BNB Hyperliquid 31 med 3.4 p95 4.0 max 4.1 >=10%: 0%
+BNB Binance 35 med 0.2 p95 0.9 max 0.9 >=10%: 0%
+BNB Lighter 4 med -1.0 p95 -0.6 max -0.6 >=10%: 0%
+SOL Hyperliquid 97 med -3.7 p95 0.5 max 1.1 >=10%: 0%
+SOL Lighter 97 med -3.4 p95 -0.8 max -0.2 >=10%: 0%
+XRP Hyperliquid 58 med -2.1 p95 4.5 max 5.0 >=10%: 0%
+XRP Binance 69 med -2.4 p95 1.1 max 1.9 >=10%: 0%
+XAU Hyperliquid 48 med 1.0 p95 6.0 max 7.3 >=10%: 0%
+XAU Binance 52 med 0.3 p95 12.7 max 26.0 >=10%: 6%
+HYPE Hyperliquid 242 med 4.9 p95 7.5 max 16.0 >=10%: 1%
+HYPE Binance 22 med 5.4 p95 6.1 max 6.2 >=10%: 0%
+HYPE Bybit 190 med 0.4 p95 2.5 max 9.2 >=10%: 0%
+BTC Hyperliquid 920 med 3.7 p95 5.5 max 7.2 >=10%: 0%
+BTC Binance 793 med 2.3 p95 4.5 max 5.5 >=10%: 0%
+BTC Lighter 148 med 4.1 p95 4.8 max 5.0 >=10%: 0%
+ETH Hyperliquid 949 med 3.5 p95 5.6 max 8.4 >=10%: 0%
+ETH Binance 1005 med 1.7 p95 4.1 max 5.6 >=10%: 0%
+ETH Lighter 246 med 3.5 p95 4.8 max 5.3 >=10%: 0%
+Binance BZUSDT 21 May 2026 sell / Hyperliquid xyz:BRENTOIL 21 May 2026 buy: profitable days 16 | best-hour notional med 1894 profit $ med 9.0 max 191.0
+Binance CLUSDT 21 May 2026 sell / Hyperliquid xyz:CL 21 May 2026 buy: profitable days 19 | best-hour notional med 862 profit $ med 3.0 max 120.3
+Binance XAUUSDT 27 Mar 2026 sell / Hyperliquid xyz:GOLD 27 Mar 2026 buy: profitable days 8 | best-hour notional med 7218 profit $ med 4.9 max 405.5
+Binance XAUUSDT 24 Apr 2026 sell / Hyperliquid xyz:GOLD 24 Apr 2026 buy: profitable days 3 | best-hour notional med 122 profit $ med 0.3 max 52.8
+Hyperliquid xyz:BRENTOIL 21 May 2026 sell / Binance BZUSDT 21 May 2026 buy: profitable days 12 | best-hour notional med 524 profit $ med 0.8 max 20.3
+Binance CLUSDT 18 Jun 2026 sell / Hyperliquid xyz:CL 18 Jun 2026 buy: profitable days 5 | best-hour notional med 109 profit $ med 0.0 max 0.3
+Binance BZUSDT 18 Jun 2026 sell / Hyperliquid xyz:BRENTOIL 18 Jun 2026 buy: profitable days 12 | best-hour notional med 447 profit $ med 0.6 max 5.7

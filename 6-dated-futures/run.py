@@ -1,8 +1,8 @@
 """Dated futures vs Boros fixed + perp, same expiry (within 1 day). Annualised premium = (F/S-1)*365/days (verified).
 carry: long future (pay premium b), short perp, sell Boros at bid -> bid-b. reverse: short future, long perp, buy Boros at ask -> b-ask."""
+import sys, os; sys.path[:0] = [os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', d) for d in ('shared', '4-two-collaterals')]
 from lib import *
 import glob
-from t1_small import I
 FUT=collections.defaultdict(dict)
 for fn in glob.glob(A+'futures-premium__*'):
     v,c,d=os.path.basename(fn)[len('futures-premium__'):-len('.ndjson.zip')].split('-')

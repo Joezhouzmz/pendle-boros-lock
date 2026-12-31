@@ -1,0 +1,110 @@
+
+quote at 50% of incentive range; both sides, $5k each; $/30 days
+Binance BTCUSDT #1                         mkts  8 days  405 | exit: reward  16.38 trading  -27.85 net  -11.47 fills  27.9 mkts>0 0/8 | hold: reward   8.47 trading  -18.25 net   -9.79 fills  13.6 mkts>0 2/8
+Binance ETHUSDT #2                         mkts  8 days  529 | exit: reward  18.03 trading  -54.01 net  -35.97 fills  42.6 mkts>0 1/8 | hold: reward  10.76 trading  -30.35 net  -19.59 fills  22.1 mkts>0 1/8
+Bybit HYPEUSDT #3                          mkts  8 days  243 | exit: reward  14.57 trading  -71.25 net  -56.68 fills  51.2 mkts>0 0/8 | hold: reward   8.95 trading  -42.20 net  -33.25 fills  30.7 mkts>0 0/8
+Gate BTCUSDT #1                            mkts  5 days  265 | exit: reward  14.10 trading  -36.62 net  -22.51 fills  44.4 mkts>0 0/5 | hold: reward   7.08 trading   -6.03 net    1.04 fills  26.8 mkts>0 4/5
+Gate ETHUSDT #2                            mkts  5 days  274 | exit: reward  32.71 trading  -58.16 net  -25.44 fills  69.7 mkts>0 1/5 | hold: reward  17.93 trading  -13.41 net    4.52 fills  37.8 mkts>0 2/5
+Hyperliquid BTC #1                         mkts  9 days  440 | exit: reward  15.11 trading  -32.00 net  -16.89 fills  49.9 mkts>0 1/9 | hold: reward   9.74 trading  -10.14 net   -0.40 fills  26.3 mkts>0 3/9
+Hyperliquid BTC #3                         mkts  8 days  317 | exit: reward  43.19 trading  -46.19 net   -3.00 fills  47.4 mkts>0 4/8 | hold: reward  29.03 trading  -19.92 net    9.10 fills  26.6 mkts>0 4/8
+Hyperliquid BTC - Bybit BTCUSDT #1         mkts  1 days   12 | exit: reward   3.71 trading    0.00 net    3.71 fills   0.0 mkts>0 1/1 | hold: reward   3.71 trading    0.00 net    3.71 fills   0.0 mkts>0 1/1
+Hyperliquid BTC - Gate BTCUSDT #1          mkts  4 days  149 | exit: reward  17.05 trading  -11.51 net    5.54 fills  18.6 mkts>0 3/4 | hold: reward   7.79 trading   -1.62 net    6.17 fills   9.5 mkts>0 3/4
+Hyperliquid ETH #2                         mkts  9 days  556 | exit: reward  31.05 trading  -39.13 net   -8.08 fills  53.5 mkts>0 3/9 | hold: reward  22.46 trading  -12.85 net    9.61 fills  30.8 mkts>0 5/9
+Hyperliquid ETH - Gate ETHUSDT #2          mkts  4 days  149 | exit: reward   7.70 trading   -9.74 net   -2.04 fills  20.6 mkts>0 2/4 | hold: reward   5.34 trading   -2.79 net    2.56 fills   9.9 mkts>0 4/4
+Hyperliquid ETH - OKX ETHUSDT #2           mkts  2 days   31 | exit: reward   6.00 trading   -6.38 net   -0.38 fills   4.9 mkts>0 1/2 | hold: reward   4.93 trading    4.63 net    9.56 fills   2.0 mkts>0 2/2
+Hyperliquid HYPE #3                        mkts  8 days  243 | exit: reward  12.43 trading  -81.06 net  -68.62 fills  35.8 mkts>0 0/8 | hold: reward   8.72 trading  -31.22 net  -22.49 fills  24.3 mkts>0 3/8
+Lighter BTC #1                             mkts  4 days  196 | exit: reward  17.45 trading  -25.60 net   -8.15 fills  21.8 mkts>0 1/4 | hold: reward  12.45 trading  -12.46 net   -0.00 fills  11.9 mkts>0 2/4
+Lighter ETH #2                             mkts  8 days  339 | exit: reward  12.47 trading  -55.47 net  -42.99 fills  47.4 mkts>0 0/8 | hold: reward   7.06 trading  -29.01 net  -21.95 fills  26.2 mkts>0 0/8
+OKX BTCUSDT #1                             mkts  8 days  325 | exit: reward  13.31 trading  -35.25 net  -21.94 fills  34.7 mkts>0 0/8 | hold: reward   8.57 trading  -19.40 net  -10.83 fills  19.0 mkts>0 0/8
+OKX ETHUSDT #2                             mkts  8 days  339 | exit: reward  32.82 trading  -52.79 net  -19.98 fills  52.3 mkts>0 1/8 | hold: reward  19.78 trading  -20.21 net   -0.43 fills  27.4 mkts>0 4/8
+
+quote at 95% of incentive range; both sides, $5k each; $/30 days
+Binance BTCUSDT #1                         mkts  8 days  405 | exit: reward  16.38 trading  -13.53 net    2.85 fills  14.6 mkts>0 4/8 | hold: reward   9.29 trading   -8.49 net    0.80 fills   7.2 mkts>0 4/8
+Binance ETHUSDT #2                         mkts  8 days  529 | exit: reward  18.03 trading  -28.65 net  -10.62 fills  22.7 mkts>0 1/8 | hold: reward  10.33 trading  -11.72 net   -1.39 fills  12.1 mkts>0 5/8
+Bybit HYPEUSDT #3                          mkts  8 days  243 | exit: reward  14.57 trading  -51.77 net  -37.20 fills  28.1 mkts>0 0/8 | hold: reward   9.28 trading  -30.81 net  -21.53 fills  16.9 mkts>0 1/8
+Gate BTCUSDT #1                            mkts  5 days  265 | exit: reward  14.10 trading  -15.91 net   -1.80 fills  20.6 mkts>0 2/5 | hold: reward   8.01 trading   -0.94 net    7.07 fills  10.5 mkts>0 3/5
+Gate ETHUSDT #2                            mkts  5 days  274 | exit: reward  32.71 trading  -23.82 net    8.89 fills  32.6 mkts>0 4/5 | hold: reward  18.79 trading  -11.09 net    7.70 fills  16.2 mkts>0 3/5
+Hyperliquid BTC #1                         mkts  9 days  440 | exit: reward  15.11 trading  -10.82 net    4.29 fills  18.9 mkts>0 5/9 | hold: reward   9.84 trading   -4.97 net    4.87 fills  10.3 mkts>0 5/9
+Hyperliquid BTC #3                         mkts  8 days  317 | exit: reward  43.19 trading  -24.60 net   18.59 fills  23.5 mkts>0 5/8 | hold: reward  27.49 trading   -5.40 net   22.09 fills  13.9 mkts>0 5/8
+Hyperliquid BTC - Bybit BTCUSDT #1         mkts  1 days   12 | exit: reward   3.71 trading    0.00 net    3.71 fills   0.0 mkts>0 1/1 | hold: reward   3.71 trading    0.00 net    3.71 fills   0.0 mkts>0 1/1
+Hyperliquid BTC - Gate BTCUSDT #1          mkts  4 days  149 | exit: reward  17.05 trading   -2.63 net   14.42 fills   5.9 mkts>0 4/4 | hold: reward   9.85 trading    0.49 net   10.34 fills   3.6 mkts>0 4/4
+Hyperliquid ETH #2                         mkts  9 days  556 | exit: reward  31.05 trading  -12.76 net   18.28 fills  20.5 mkts>0 7/9 | hold: reward  23.03 trading    1.40 net   24.44 fills  11.5 mkts>0 7/9
+Hyperliquid ETH - Gate ETHUSDT #2          mkts  4 days  149 | exit: reward   7.70 trading   -2.03 net    5.67 fills   4.8 mkts>0 4/4 | hold: reward   6.18 trading    1.85 net    8.03 fills   3.6 mkts>0 4/4
+Hyperliquid ETH - OKX ETHUSDT #2           mkts  2 days   31 | exit: reward   6.00 trading    0.00 net    6.00 fills   0.0 mkts>0 2/2 | hold: reward   6.00 trading    0.00 net    6.00 fills   0.0 mkts>0 2/2
+Hyperliquid HYPE #3                        mkts  8 days  243 | exit: reward  12.43 trading  -56.67 net  -44.23 fills  19.4 mkts>0 2/8 | hold: reward   8.19 trading  -24.27 net  -16.09 fills  12.6 mkts>0 3/8
+Lighter BTC #1                             mkts  4 days  196 | exit: reward  17.45 trading  -11.82 net    5.62 fills  11.6 mkts>0 3/4 | hold: reward  11.74 trading   -4.70 net    7.04 fills   6.6 mkts>0 3/4
+Lighter ETH #2                             mkts  8 days  339 | exit: reward  12.47 trading  -29.86 net  -17.39 fills  25.6 mkts>0 1/8 | hold: reward   7.50 trading  -14.22 net   -6.71 fills  14.2 mkts>0 3/8
+OKX BTCUSDT #1                             mkts  8 days  325 | exit: reward  13.31 trading  -19.93 net   -6.62 fills  18.4 mkts>0 2/8 | hold: reward   8.52 trading   -7.90 net    0.62 fills   9.5 mkts>0 4/8
+OKX ETHUSDT #2                             mkts  8 days  339 | exit: reward  32.82 trading  -27.95 net    4.86 fills  27.6 mkts>0 6/8 | hold: reward  19.93 trading  -12.26 net    7.67 fills  14.4 mkts>0 7/8
+range 50% exit reward x1: all 12 markets later avg $-29.43; top3 picked early -> [('Binance BTCUSDT #1', -15.3, -8.2), ('OKX BTCUSDT #1', -20.1, -22.9), ('Hyperliquid ETH #2', -22.2, -0.9)] later sum $-32.0/30d
+range 50% exit reward x0.5: all 12 markets later avg $-42.44; top3 picked early -> [('Binance BTCUSDT #1', -20.1, -19.3), ('OKX BTCUSDT #1', -22.7, -31.5), ('Hyperliquid BTC #1', -29.8, -20.5)] later sum $-71.3/30d
+range 50% hold reward x1: all 12 markets later avg $-5.56; top3 picked early -> [('Gate BTCUSDT #1', 4.2, 0.4), ('OKX ETHUSDT #2', -5.0, 2.1), ('Gate ETHUSDT #2', -7.8, 7.1)] later sum $9.5/30d
+range 50% hold reward x0.5: all 12 markets later avg $-14.05; top3 picked early -> [('Gate BTCUSDT #1', 2.0, -3.5), ('OKX ETHUSDT #2', -9.8, -10.6), ('Gate ETHUSDT #2', -14.3, -2.4)] later sum $-16.5/30d
+range 95% exit reward x1: all 12 markets later avg $-6.02; top3 picked early -> [('Hyperliquid ETH #2', 4.3, 25.4), ('Hyperliquid BTC #1', 1.3, 6.5), ('Hyperliquid BTC #3', 1.1, 27.6)] later sum $59.5/30d
+range 95% exit reward x0.5: all 12 markets later avg $-19.03; top3 picked early -> [('Binance BTCUSDT #1', -5.2, -5.5), ('Hyperliquid ETH #2', -5.3, 6.9), ('Hyperliquid BTC #1', -6.0, -1.2)] later sum $0.1/30d
+range 95% hold reward x1: all 12 markets later avg $4.25; top3 picked early -> [('Gate BTCUSDT #1', 18.7, 4.5), ('Hyperliquid ETH #2', 5.2, 34.2), ('OKX ETHUSDT #2', 3.2, 10.1)] later sum $48.9/30d
+range 95% hold reward x0.5: all 12 markets later avg $-4.22; top3 picked early -> [('Gate BTCUSDT #1', 15.3, 0.4), ('OKX BTCUSDT #1', 2.3, -6.6), ('OKX ETHUSDT #2', -1.3, -2.8)] later sum $-9.0/30d
+
+later-period detail, 95% hold
+Bybit HYPEUSDT #3 20630 {'exit': (1.0, -1.7, 10, 2), 'hold': (0.5, -1.1, 8, 2)}
+Bybit HYPEUSDT #3 20665 {'exit': (1.9, -14.7, 34, 37), 'hold': (1.0, -2.9, 21, 37)}
+Bybit HYPEUSDT #3 20693 {'exit': (5.1, -6.6, 15, 34), 'hold': (2.6, -8.6, 7, 34)}
+Bybit HYPEUSDT #3 20721 {'exit': (17.4, -59.6, 42, 35), 'hold': (5.0, -42.0, 19, 35)}
+Bybit HYPEUSDT #3 20756 {'exit': (20.7, -51.6, 30, 40), 'hold': (11.7, -32.9, 19, 40)}
+Bybit HYPEUSDT #3 20784 {'exit': (36.1, -198.9, 45, 42), 'hold': (29.6, -132.2, 24, 42)}
+Bybit HYPEUSDT #3 20812 {'exit': (28.4, -64.4, 44, 42), 'hold': (20.9, -15.8, 33, 42)}
+Bybit HYPEUSDT #3 20847 {'exit': (7.4, -21.9, 8, 12), 'hold': (4.0, -14.1, 6, 12)}
+Gate BTCUSDT #1 20721 {'exit': (19.4, -26.8, 35, 48), 'hold': (10.6, 19.0, 23, 48)}
+Gate BTCUSDT #1 20756 {'exit': (7.2, -6.6, 19, 55), 'hold': (4.0, 1.2, 7, 55)}
+Gate BTCUSDT #1 20784 {'exit': (22.4, -33.8, 58, 68), 'hold': (14.4, -17.9, 31, 68)}
+Gate BTCUSDT #1 20812 {'exit': (54.2, -39.1, 48, 70), 'hold': (30.7, 2.1, 22, 70)}
+Gate BTCUSDT #1 20847 {'exit': (21.5, -34.4, 22, 26), 'hold': (11.1, -12.8, 10, 26)}
+Hyperliquid BTC #1 20630 {'exit': (3.4, -3.5, 21, 2), 'hold': (1.3, -3.4, 13, 2)}
+Hyperliquid BTC #1 20665 {'exit': (5.2, -24.0, 50, 37), 'hold': (2.2, -17.9, 30, 37)}
+Hyperliquid BTC #1 20693 {'exit': (32.4, -22.7, 40, 56), 'hold': (15.3, -21.7, 17, 56)}
+Hyperliquid BTC #1 20721 {'exit': (50.6, -33.1, 46, 93), 'hold': (32.0, -10.1, 28, 93)}
+Hyperliquid BTC #1 20756 {'exit': (10.7, -16.9, 26, 62), 'hold': (7.4, -17.8, 17, 62)}
+Hyperliquid BTC #1 20784 {'exit': (29.5, -31.1, 61, 68), 'hold': (20.8, 7.4, 28, 68)}
+Hyperliquid BTC #1 20812 {'exit': (59.4, -23.1, 29, 70), 'hold': (35.8, -15.3, 15, 70)}
+Hyperliquid BTC #1 20847 {'exit': (9.9, -4.3, 4, 41), 'hold': (9.1, 5.8, 3, 41)}
+Hyperliquid BTC #1 20875 {'exit': (20.6, 0.0, 0, 12), 'hold': (20.6, 0.0, 0, 12)}
+Hyperliquid BTC #3 20630 {'exit': (0.1, -2.1, 23, 2), 'hold': (0.0, -0.6, 14, 2)}
+Hyperliquid BTC #3 20665 {'exit': (5.6, -16.0, 38, 37), 'hold': (2.2, -9.4, 22, 37)}
+Hyperliquid BTC #3 20693 {'exit': (43.3, -15.8, 30, 34), 'hold': (26.1, -14.2, 16, 34)}
+Hyperliquid BTC #3 20721 {'exit': (33.0, -44.1, 41, 35), 'hold': (22.3, -23.6, 22, 35)}
+Hyperliquid BTC #3 20756 {'exit': (97.9, -77.3, 36, 55), 'hold': (59.3, -21.6, 23, 55)}
+Hyperliquid BTC #3 20784 {'exit': (133.6, -36.4, 43, 68), 'hold': (94.6, -4.2, 32, 68)}
+Hyperliquid BTC #3 20812 {'exit': (122.3, -65.4, 35, 61), 'hold': (70.5, 12.2, 17, 61)}
+Hyperliquid BTC #3 20847 {'exit': (21.3, -3.3, 3, 26), 'hold': (15.9, 4.3, 1, 26)}
+Hyperliquid BTC - Bybit BTCUSDT #1 20847 {'exit': (1.5, 0.0, 0, 12), 'hold': (1.5, 0.0, 0, 12)}
+Hyperliquid BTC - Gate BTCUSDT #1 20784 {'exit': (51.4, -10.0, 24, 41), 'hold': (19.3, 9.4, 13, 41)}
+Hyperliquid BTC - Gate BTCUSDT #1 20812 {'exit': (17.4, -4.7, 2, 56), 'hold': (15.1, -3.9, 2, 56)}
+Hyperliquid BTC - Gate BTCUSDT #1 20847 {'exit': (12.9, 1.7, 3, 41), 'hold': (11.6, -3.1, 3, 41)}
+Hyperliquid BTC - Gate BTCUSDT #1 20875 {'exit': (2.8, 0.0, 0, 11), 'hold': (2.8, 0.0, 0, 11)}
+Hyperliquid ETH #2 20630 {'exit': (0.8, -1.9, 24, 2), 'hold': (0.6, -1.1, 15, 2)}
+Hyperliquid ETH #2 20665 {'exit': (22.7, -28.9, 40, 37), 'hold': (12.4, -37.7, 17, 37)}
+Hyperliquid ETH #2 20693 {'exit': (48.6, -30.0, 53, 56), 'hold': (40.4, -0.7, 32, 56)}
+Hyperliquid ETH #2 20721 {'exit': (47.7, -32.2, 55, 93), 'hold': (36.5, -18.2, 30, 93)}
+Hyperliquid ETH #2 20756 {'exit': (31.9, -22.1, 52, 62), 'hold': (21.9, 9.7, 28, 62)}
+Hyperliquid ETH #2 20784 {'exit': (89.0, -73.8, 105, 69), 'hold': (58.6, -13.9, 56, 69)}
+Hyperliquid ETH #2 20812 {'exit': (261.9, -40.9, 45, 184), 'hold': (188.1, 75.4, 30, 184)}
+Hyperliquid ETH #2 20847 {'exit': (36.8, -2.8, 4, 41), 'hold': (35.9, 5.8, 3, 41)}
+Hyperliquid ETH #2 20875 {'exit': (35.8, -3.7, 2, 12), 'hold': (32.2, 6.7, 2, 12)}
+Hyperliquid ETH - Gate ETHUSDT #2 20784 {'exit': (14.8, -6.0, 18, 41), 'hold': (9.1, 3.2, 13, 41)}
+Hyperliquid ETH - Gate ETHUSDT #2 20812 {'exit': (9.8, -4.1, 6, 56), 'hold': (7.9, 6.0, 5, 56)}
+Hyperliquid ETH - Gate ETHUSDT #2 20847 {'exit': (10.2, 0.0, 0, 41), 'hold': (10.2, 0.0, 0, 41)}
+Hyperliquid ETH - Gate ETHUSDT #2 20875 {'exit': (3.3, 0.0, 0, 11), 'hold': (3.3, 0.0, 0, 11)}
+Hyperliquid ETH - OKX ETHUSDT #2 20847 {'exit': (2.9, 0.0, 0, 19), 'hold': (2.9, 0.0, 0, 19)}
+Hyperliquid ETH - OKX ETHUSDT #2 20875 {'exit': (3.2, 0.0, 0, 11), 'hold': (3.2, 0.0, 0, 11)}
+Hyperliquid HYPE #3 20630 {'exit': (1.8, -2.6, 12, 2), 'hold': (1.3, -0.0, 10, 2)}
+Hyperliquid HYPE #3 20665 {'exit': (1.5, -5.3, 25, 37), 'hold': (1.2, -0.7, 10, 37)}
+Hyperliquid HYPE #3 20693 {'exit': (17.1, -81.6, 55, 34), 'hold': (9.4, -26.6, 41, 34)}
+Hyperliquid HYPE #3 20721 {'exit': (9.7, -14.3, 11, 35), 'hold': (4.8, -22.7, 5, 35)}
+Hyperliquid HYPE #3 20756 {'exit': (8.7, -4.8, 3, 40), 'hold': (5.1, -9.5, 2, 40)}
+Hyperliquid HYPE #3 20784 {'exit': (45.9, -321.9, 38, 42), 'hold': (34.4, -141.7, 26, 42)}
+Hyperliquid HYPE #3 20812 {'exit': (12.7, -25.8, 10, 42), 'hold': (8.1, 7.8, 7, 42)}
+Hyperliquid HYPE #3 20847 {'exit': (3.4, -2.8, 3, 12), 'hold': (2.0, -3.3, 1, 12)}
+Lighter BTC #1 20756 {'exit': (25.0, -12.3, 20, 41), 'hold': (12.7, -13.8, 10, 41)}
+Lighter BTC #1 20784 {'exit': (30.8, -8.0, 13, 69), 'hold': (25.7, -12.8, 8, 69)}
+Lighter BTC #1 20812 {'exit': (32.2, -22.0, 29, 61), 'hold': (23.1, 5.4, 18, 61)}
+Lighter BTC #1 20847 {'exit': (26.2, -35.1, 14, 26), 'hold': (15.4, -9.5, 7, 26)}

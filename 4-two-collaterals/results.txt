@@ -1,0 +1,50 @@
+Hyperliquid BTC 31 Oct 2025    snaps    691 step  3600s fee 0.50pp | top gap med +0.15 max +1.04 | profitable  9.70% episodes  16
+Hyperliquid ETH 31 Oct 2025    snaps    691 step  3600s fee 0.50pp | top gap med +0.17 max +1.84 | profitable 19.10% episodes  22
+Hyperliquid BTC 28 Nov 2025    snaps    572 step  3600s fee 0.50pp | top gap med +0.09 max +1.32 | profitable  6.29% episodes  13
+Hyperliquid ETH 28 Nov 2025    snaps    898 step  3600s fee 0.50pp | top gap med +0.17 max +4.94 | profitable 10.91% episodes  25
+Hyperliquid BTC 26 Dec 2025    snaps    835 step  3600s fee 0.50pp | top gap med +0.08 max +0.82 | profitable  1.80% episodes   6
+Hyperliquid ETH 26 Dec 2025    snaps    835 step  3600s fee 0.50pp | top gap med +0.15 max +1.08 | profitable  1.80% episodes   9
+Hyperliquid BTC 30 Jan 2026    snaps   1048 step  3600s fee 0.30pp | top gap med +0.12 max +1.29 | profitable 21.47% episodes  35
+Hyperliquid ETH 30 Jan 2026    snaps   1048 step  3600s fee 0.30pp | top gap med +0.08 max +0.83 | profitable  9.06% episodes  35
+Hyperliquid ETH 27 Feb 2026    snaps    716 step  3600s fee 0.30pp | top gap med +0.07 max +1.61 | profitable 11.17% episodes  26
+Hyperliquid BTC 27 Feb 2026    snaps    716 step  3600s fee 0.30pp | top gap med +0.11 max +1.34 | profitable 12.43% episodes  33
+Hyperliquid BTC 27 Mar 2026    snaps    685 step  3600s fee 0.30pp | top gap med +0.07 max +2.89 | profitable  9.05% episodes  43
+Hyperliquid BTC 24 Apr 2026    snaps    704 step  3600s fee 0.30pp | top gap med +0.04 max +2.11 | profitable 10.23% episodes  33
+Hyperliquid BTC 29 May 2026    snaps   1016 step  3600s fee 0.30pp | top gap med +0.06 max +1.41 | profitable  6.00% episodes  41
+Hyperliquid BTC 26 Jun 2026    snaps    880 step  3600s fee 0.30pp | top gap med +0.07 max +1.19 | profitable  4.66% episodes  19
+Hyperliquid BTC 31 Jul 2026    snaps   1046 step  3600s fee 0.30pp | top gap med +0.02 max +0.67 | profitable  6.12% episodes  31
+Hyperliquid BTC 28 Aug 2026    snaps    873 step  3600s fee 0.30pp | top gap med -0.05 max +1.28 | profitable  6.30% episodes  22
+Hyperliquid BTC 25 Sep 2026    snaps    881 step  3600s fee 0.30pp | top gap med +0.18 max +3.99 | profitable 35.41% episodes  47
+Hyperliquid BTC 30 Oct 2026    snaps   1359 step  3600s fee 0.30pp | top gap med -0.09 max +3.10 | profitable 11.48% episodes  32
+Hyperliquid BTC 27 Nov 2026    snaps   1671 step  3600s fee 0.30pp | top gap med -0.09 max +1.77 | profitable  4.31% episodes  20
+Hyperliquid BTC 25 Dec 2026    snaps   1521 step  3600s fee 0.30pp | top gap med +0.01 max +1.33 | profitable  4.80% episodes  23
+Hyperliquid BTC 29 Jan 2027    snaps    626 step  3600s fee 0.30pp | top gap med +0.04 max +0.52 | profitable  3.67% episodes   2
+episodes 533 last >=2 snapshots 255 median hours 1
+
+[first snapshot] trades 533
+  no capital limit: notional med $5,785 p90 $123,631; profit/trade med $0.07 p90 $4.90 max $395; total $2,133
+  max $5k notional: profit/trade med $0.04 p90 $0.62 max $13.88; total $152
+  full-size $ by month {'2025-10': 450, '2025-11': 47, '2025-12': 194, '2026-01': 201, '2026-02': 146, '2026-03': 68, '2026-04': 249, '2026-05': 17, '2026-06': 24, '2026-07': 42, '2026-08': 92, '2026-09': 558, '2026-10': 6, '2026-11': 39, '2026-12': 0}
+  cap $250 min profit $2: trades 5, total $34 over ~15 months ($2.3/month, 11%/yr on capital) | size-drift residual sd $0.01 worst $0.22 (n=2)
+  cap $2500 min profit $2: trades 33, total $256 over ~15 months ($17.1/month, 8%/yr on capital) | size-drift residual sd $0.69 worst $-0.83 (n=7)
+  cap $250 min profit $4: trades 4, total $32 over ~15 months ($2.1/month, 10%/yr on capital) | size-drift residual sd $0.00 worst $0.22 (n=1)
+  cap $2500 min profit $4: trades 19, total $220 over ~15 months ($14.7/month, 7%/yr on capital) | size-drift residual sd $0.75 worst $-0.83 (n=5)
+
+[second snapshot (gap lasted >=1h)] trades 255
+  no capital limit: notional med $7,919 p90 $103,248; profit/trade med $0.07 p90 $6.02 max $102; total $798
+  max $5k notional: profit/trade med $0.04 p90 $0.91 max $13.87; total $93
+  full-size $ by month {'2025-10': 223, '2025-11': 41, '2025-12': 137, '2026-01': 73, '2026-02': 91, '2026-03': 21, '2026-04': 14, '2026-05': 8, '2026-06': 3, '2026-07': 29, '2026-08': 71, '2026-09': 87, '2026-10': 1, '2026-11': 0, '2026-12': 0}
+  cap $250 min profit $2: trades 5, total $22 over ~15 months ($1.5/month, 7%/yr on capital) | size-drift residual sd $0.24 worst $-0.24 (n=2)
+  cap $2500 min profit $2: trades 25, total $156 over ~15 months ($10.4/month, 5%/yr on capital) | size-drift residual sd $1.11 worst $-0.95 (n=5)
+  cap $250 min profit $4: trades 2, total $16 over ~15 months ($1.1/month, 5%/yr on capital) | size-drift residual sd $0.00 worst $-0.06 (n=1)
+  cap $2500 min profit $4: trades 13, total $128 over ~15 months ($8.6/month, 4%/yr on capital) | size-drift residual sd $1.24 worst $-0.95 (n=4)
+
+largest episodes
+  Hyperliquid BTC 30 Oct 2026 2026-09-14 22:00 gap 2.64pp notional $212,077 profit $429 lasted 5h days left 45
+  Hyperliquid BTC 30 Oct 2026 2026-09-15 01:00 gap 0.90pp notional $875,020 profit $395 lasted 1h days left 45
+  Hyperliquid BTC 25 Sep 2026 2026-09-11 11:00 gap 1.21pp notional $1,571,425 profit $345 lasted 40h days left 14
+  Hyperliquid BTC 30 Oct 2026 2026-09-13 14:00 gap 1.32pp notional $436,906 profit $291 lasted 38h days left 46
+  Hyperliquid ETH 31 Oct 2025 2025-10-02 03:00 gap 1.65pp notional $319,128 profit $239 lasted 28h days left 29
+  Hyperliquid ETH 31 Oct 2025 2025-10-12 03:00 gap 1.13pp notional $923,173 profit $162 lasted 2h days left 19
+  Hyperliquid BTC 29 May 2026 2026-04-19 01:00 gap 1.41pp notional $296,086 profit $127 lasted 1h days left 40
+  Hyperliquid ETH 28 Nov 2025 2025-11-15 03:00 gap 1.15pp notional $930,166 profit $124 lasted 10h days left 13
