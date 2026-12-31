@@ -1,0 +1,155 @@
+{
+ "first": "2025-09-11",
+ "last": "2026-12-29",
+ "too_thin": {
+  "BTC": 76,
+  "ETH": 34,
+  "HYPE": 20
+ },
+ "tbill_last": [
+  "2026-12-30",
+  4.43
+ ],
+ "groups": {
+  "HYPE + Pendle PT": {
+   "entries": 87,
+   "days": 87,
+   "maturities": 5,
+   "p10": 2.24,
+   "median": 4.94,
+   "median_topup": 3.81,
+   "p90": 6.78,
+   "best": 8.67,
+   "share_ge_10": 0.0,
+   "share_negative": 0.011,
+   "share_price_up_15": 0.701
+  },
+  "HYPE spot": {
+   "entries": 318,
+   "days": 312,
+   "maturities": 14,
+   "p10": 1.68,
+   "median": 4.51,
+   "median_topup": 4.23,
+   "p90": 6.56,
+   "best": 10.43,
+   "share_ge_10": 0.006,
+   "share_negative": 0.013,
+   "share_price_up_15": 0.547
+  },
+  "BTC spot": {
+   "entries": 1072,
+   "days": 409,
+   "maturities": 17,
+   "p10": -0.19,
+   "median": 3.33,
+   "median_topup": 3.19,
+   "p90": 5.18,
+   "best": 7.1,
+   "share_ge_10": 0.0,
+   "share_negative": 0.112,
+   "share_price_up_15": 0.173
+  },
+  "ETH spot": {
+   "entries": 859,
+   "days": 458,
+   "maturities": 17,
+   "p10": 0.37,
+   "median": 3.3,
+   "median_topup": 3.06,
+   "p90": 5.28,
+   "best": 8.02,
+   "share_ge_10": 0.0,
+   "share_negative": 0.087,
+   "share_price_up_15": 0.295
+  }
+ },
+ "pt_vs_spot_same_entries": 0.44,
+ "pt_by_maturity": {
+  "2026-02-27": {
+   "entries": 17,
+   "days": 17,
+   "maturities": 1,
+   "p10": 5.31,
+   "median": 6.78,
+   "median_topup": 6.73,
+   "p90": 8.04,
+   "best": 8.67,
+   "share_ge_10": 0.0,
+   "share_negative": 0.0,
+   "share_price_up_15": 0.412
+  },
+  "2026-03-27": {
+   "entries": 9,
+   "days": 9,
+   "maturities": 1,
+   "p10": -0.14,
+   "median": 2.58,
+   "median_topup": 2.21,
+   "p90": 3.2,
+   "best": 3.2,
+   "share_ge_10": 0.0,
+   "share_negative": 0.111,
+   "share_price_up_15": 1.0
+  },
+  "2026-08-28": {
+   "entries": 24,
+   "days": 24,
+   "maturities": 1,
+   "p10": 2.15,
+   "median": 4.11,
+   "median_topup": 2.92,
+   "p90": 5.11,
+   "best": 5.26,
+   "share_ge_10": 0.0,
+   "share_negative": 0.0,
+   "share_price_up_15": 1.0
+  },
+  "2026-09-25": {
+   "entries": 24,
+   "days": 24,
+   "maturities": 1,
+   "p10": 2.47,
+   "median": 3.79,
+   "median_topup": 3.58,
+   "p90": 6.52,
+   "best": 6.7,
+   "share_ge_10": 0.0,
+   "share_negative": 0.0,
+   "share_price_up_15": 0.875
+  },
+  "2027-01-29": {
+   "entries": 13,
+   "days": 13,
+   "maturities": 1,
+   "p10": 5.0,
+   "median": 5.62,
+   "median_topup": 5.62,
+   "p90": 5.94,
+   "best": 6.01,
+   "share_ge_10": 0.0,
+   "share_negative": 0.0,
+   "share_price_up_15": 0.0
+  }
+ },
+ "best_market_each_day": {
+  "HYPE": {
+   "days": 312,
+   "median": 4.64,
+   "share_ge_10": 0.006,
+   "share_above_tbill": 0.641
+  },
+  "BTC": {
+   "days": 409,
+   "median": 3.77,
+   "share_ge_10": 0.0,
+   "share_above_tbill": 0.457
+  },
+  "ETH": {
+   "days": 458,
+   "median": 3.58,
+   "share_ge_10": 0.0,
+   "share_above_tbill": 0.402
+  }
+ }
+}
